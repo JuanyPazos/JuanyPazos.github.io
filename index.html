@@ -4,9 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+<meta name="description" content="Portfolio de Juan Ignacio Pazos. Desarrollo de videojuegos, proyectos académicos y creaciones independientes.">
 <title>Juan Ignacio Pazos — Portfolio</title>
-<meta name="description" content="Portfolio personal de Juan Ignacio Pazos. Proyectos académicos y desarrollo independiente de videojuegos.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,12 +14,12 @@
 <style>
 :root {
   --green: #183d30;
-  --green-light: #285442;
+  --green-dark: #102d23;
   --cream: #f2eedf;
-  --cream-dark: #e7e1cf;
+  --cream-alt: #eae5d5;
   --olive: #718064;
   --text: #263b30;
-  --muted: #788073;
+  --muted: #74796e;
   --line: #d9d4c3;
 }
 
@@ -51,7 +50,7 @@ a {
   margin: auto;
 }
 
-/* NAVIGATION */
+/* NAVEGACIÓN */
 
 header {
   background: var(--green);
@@ -59,10 +58,11 @@ header {
 }
 
 nav {
-  height: 82px;
+  min-height: 82px;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 25px;
 }
 
 .logo {
@@ -73,7 +73,7 @@ nav {
 
 .nav-links {
   display: flex;
-  gap: 32px;
+  gap: 30px;
   font-size: 13px;
   color: #d5ddcf;
 }
@@ -82,24 +82,25 @@ nav {
   color: white;
 }
 
-/* HERO */
+/* PORTADA */
 
 .hero {
   background: var(--green);
   color: var(--cream);
-  padding: 105px 0 120px;
+  padding: 110px 0 120px;
 }
 
 .hero-content {
   max-width: 850px;
 }
 
-.eyebrow {
+.eyebrow,
+.section-number {
   color: #bdc9b2;
   text-transform: uppercase;
   font-size: 11px;
   letter-spacing: 3px;
-  font-weight: 600;
+  font-weight: 700;
 }
 
 .hero h1 {
@@ -130,17 +131,19 @@ nav {
   flex-wrap: wrap;
 }
 
-.primary-link {
+.primary-link,
+.contact-button {
+  display: inline-block;
   background: var(--cream);
   color: var(--green);
   padding: 13px 23px;
   font-size: 13px;
   font-weight: 700;
-  border-radius: 3px;
   transition: .2s;
 }
 
-.primary-link:hover {
+.primary-link:hover,
+.contact-button:hover {
   background: white;
   transform: translateY(-2px);
 }
@@ -150,30 +153,28 @@ nav {
   font-size: 13px;
 }
 
-/* SECTIONS */
+/* SECCIONES */
 
 section {
-  padding: 100px 0;
+  padding: 95px 0;
 }
 
 .section-heading {
   margin-bottom: 45px;
 }
 
-.section-number {
-  font-size: 11px;
-  letter-spacing: 3px;
+.section-heading .section-number {
   color: var(--olive);
-  font-weight: 700;
 }
 
-.section-heading h2 {
+.section-heading h2,
+.about h2 {
   font-family: 'Playfair Display', serif;
+  color: var(--green);
   font-size: clamp(34px, 5vw, 48px);
   font-weight: 500;
-  margin-top: 10px;
-  color: var(--green);
   line-height: 1.2;
+  margin-top: 10px;
 }
 
 .section-intro {
@@ -183,7 +184,7 @@ section {
   max-width: 620px;
 }
 
-/* ABOUT */
+/* SOBRE MÍ */
 
 .about {
   display: grid;
@@ -193,11 +194,7 @@ section {
 }
 
 .about h2 {
-  font-family: 'Playfair Display', serif;
-  color: var(--green);
   font-size: 42px;
-  line-height: 1.2;
-  font-weight: 500;
 }
 
 .about-text {
@@ -217,13 +214,12 @@ section {
   padding: 7px 13px;
   font-size: 11px;
   color: var(--green);
-  border-radius: 2px;
 }
 
-/* PROJECTS */
+/* PROYECTOS ACADÉMICOS */
 
 .academic {
-  background: #eae5d5;
+  background: var(--cream-alt);
 }
 
 .project-list {
@@ -258,7 +254,7 @@ section {
 }
 
 .project-info p {
-  color: #74796e;
+  color: var(--muted);
   font-size: 13px;
   max-width: 570px;
 }
@@ -277,7 +273,6 @@ section {
   color: var(--green);
   font-size: 12px;
   white-space: nowrap;
-  border-radius: 2px;
   transition: .2s;
 }
 
@@ -286,7 +281,7 @@ section {
   color: var(--cream);
 }
 
-/* INDEPENDENT PROJECTS */
+/* PROYECTOS INDEPENDIENTES */
 
 .independent {
   background: var(--cream);
@@ -334,6 +329,7 @@ section {
   font-weight: 600;
   text-align: center;
   padding: 20px;
+  line-height: 1.2;
 }
 
 .visual-small {
@@ -367,7 +363,7 @@ section {
 
 .game-content p {
   font-size: 13px;
-  color: #72776c;
+  color: var(--muted);
   min-height: 65px;
 }
 
@@ -396,7 +392,7 @@ section {
   text-decoration: underline;
 }
 
-/* CONTACT */
+/* CONTACTO */
 
 .contact {
   background: var(--green);
@@ -422,23 +418,13 @@ section {
 }
 
 .contact-button {
-  display: inline-block;
   margin-top: 28px;
-  padding: 13px 22px;
-  background: var(--cream);
-  color: var(--green);
-  font-size: 12px;
-  font-weight: 700;
 }
 
-.contact-button:hover {
-  background: white;
-}
-
-/* FOOTER */
+/* PIE DE PÁGINA */
 
 footer {
-  background: #102d23;
+  background: var(--green-dark);
   color: #b9c5b7;
   padding: 25px 0;
   font-size: 11px;
@@ -451,11 +437,10 @@ footer {
   flex-wrap: wrap;
 }
 
-/* RESPONSIVE */
+/* ADAPTACIÓN A MÓVILES */
 
 @media (max-width: 700px) {
   nav {
-    height: auto;
     min-height: 75px;
     flex-wrap: wrap;
     padding: 15px 0;
@@ -464,6 +449,7 @@ footer {
   .nav-links {
     gap: 15px;
     font-size: 11px;
+    flex-wrap: wrap;
   }
 
   .hero {
@@ -525,9 +511,7 @@ footer {
     <div class="container">
       <div class="hero-content">
 
-        <div class="eyebrow">
-          Portfolio personal · 2026
-        </div>
+        <div class="eyebrow">Portfolio personal · 2026</div>
 
         <h1>
           Juan Ignacio<br>
@@ -554,11 +538,10 @@ footer {
     </div>
   </section>
 
-  <!-- SOBRE MI -->
+  <!-- SOBRE MÍ -->
 
   <section id="about">
     <div class="container">
-
       <div class="about">
 
         <div>
@@ -596,15 +579,13 @@ footer {
     </div>
   </section>
 
-  <!-- PROYECTOS ACADEMICOS -->
+  <!-- PROYECTOS ACADÉMICOS -->
 
   <section class="academic" id="academic">
     <div class="container">
 
       <div class="section-heading">
-        <div class="section-number">
-          01 — FORMACIÓN
-        </div>
+        <div class="section-number">01 — FORMACIÓN</div>
 
         <h2>Proyectos académicos.</h2>
 
@@ -630,9 +611,9 @@ footer {
           </div>
 
           <a class="project-action"
-             href="archivos/actividad-gato.sb3"
-             download>
-            Descargar proyecto ↗
+             href="https://github.com/JuanyPazos/JuanyPazos.github.io/tree/main/Proyecto%20A"
+             target="_blank" rel="noopener noreferrer">
+            Ver proyecto y archivos ↗
           </a>
         </article>
 
@@ -640,7 +621,7 @@ footer {
           <div class="project-number">02</div>
 
           <div class="project-info">
-            <div class="project-meta">Nivel II · Videojuego</div>
+            <div class="project-meta">Nivel II · Programación con Python</div>
             <h3>Batalla del Guerrero</h3>
             <p>
               Videojuego desarrollado como trabajo práctico
@@ -649,9 +630,9 @@ footer {
           </div>
 
           <a class="project-action"
-             href="archivos/batalla-del-guerrero.exe"
-             download>
-            Descargar juego ↗
+             href="https://github.com/JuanyPazos/JuanyPazos.github.io/tree/main/Proyecto%20B"
+             target="_blank" rel="noopener noreferrer">
+            Ver proyecto y archivos ↗
           </a>
         </article>
 
@@ -659,18 +640,18 @@ footer {
           <div class="project-number">03</div>
 
           <div class="project-info">
-            <div class="project-meta">Nivel III · Unity 3D</div>
+            <div class="project-meta">Nivel III · Narrativa y Art Game</div>
             <h3>Trabajo Final</h3>
             <p>
-              Proyecto de desarrollo tridimensional realizado
-              en Unity, correspondiente al tercer nivel.
+              Proyecto tridimensional desarrollado en Unity,
+              correspondiente al tercer nivel de formación.
             </p>
           </div>
 
           <a class="project-action"
-             href="archivos/proyecto-nivel-3.zip"
-             download>
-            Descargar archivos ↗
+             href="https://github.com/JuanyPazos/JuanyPazos.github.io/tree/main/Proyecto%20C"
+             target="_blank" rel="noopener noreferrer">
+            Ver proyecto y archivos ↗
           </a>
         </article>
 
@@ -684,9 +665,7 @@ footer {
     <div class="container">
 
       <div class="section-heading">
-        <div class="section-number">
-          02 — DESARROLLO INDEPENDIENTE
-        </div>
+        <div class="section-number">02 — DESARROLLO INDEPENDIENTE</div>
 
         <h2>Proyectos independientes.</h2>
 
@@ -708,7 +687,6 @@ footer {
           </div>
 
           <div class="game-content">
-
             <div class="game-category">
               ROBLOX · COLLECTION GAME
             </div>
@@ -727,12 +705,10 @@ footer {
 
               <a class="game-link"
                  href="https://www.roblox.com/games/113562358692735/My-KPOP-Singers-2"
-                 target="_blank"
-                 rel="noopener noreferrer">
+                 target="_blank" rel="noopener noreferrer">
                 Jugar al juego ↗
               </a>
             </div>
-
           </div>
         </article>
 
@@ -746,7 +722,6 @@ footer {
           </div>
 
           <div class="game-content">
-
             <div class="game-category">
               ROBLOX · SIMULATOR
             </div>
@@ -764,12 +739,10 @@ footer {
 
               <a class="game-link"
                  href="https://www.roblox.com/games/139534576397546/Load-the-Plane"
-                 target="_blank"
-                 rel="noopener noreferrer">
+                 target="_blank" rel="noopener noreferrer">
                 Jugar al juego ↗
               </a>
             </div>
-
           </div>
         </article>
 
@@ -782,9 +755,7 @@ footer {
   <section class="contact" id="contact">
     <div class="container">
 
-      <div class="section-number">
-        03 — CONTACTO
-      </div>
+      <div class="section-number">03 — CONTACTO</div>
 
       <h2>Sigamos en contacto.</h2>
 
@@ -795,8 +766,7 @@ footer {
 
       <a class="contact-button"
          href="https://github.com/JuanyPazos"
-         target="_blank"
-         rel="noopener noreferrer">
+         target="_blank" rel="noopener noreferrer">
         Visitar mi GitHub ↗
       </a>
 
@@ -816,3 +786,4 @@ footer {
 
 </body>
 </html>
+
