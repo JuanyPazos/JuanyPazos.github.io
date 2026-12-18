@@ -1,0 +1,818 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Juan Ignacio Pazos — Portfolio</title>
+<meta name="description" content="Portfolio personal de Juan Ignacio Pazos. Proyectos académicos y desarrollo independiente de videojuegos.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green: #183d30;
+  --green-light: #285442;
+  --cream: #f2eedf;
+  --cream-dark: #e7e1cf;
+  --olive: #718064;
+  --text: #263b30;
+  --muted: #788073;
+  --line: #d9d4c3;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1120px, 88%);
+  margin: auto;
+}
+
+/* NAVIGATION */
+
+header {
+  background: var(--green);
+  color: var(--cream);
+}
+
+nav {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+  font-size: 13px;
+  color: #d5ddcf;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+/* HERO */
+
+.hero {
+  background: var(--green);
+  color: var(--cream);
+  padding: 105px 0 120px;
+}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.eyebrow {
+  color: #bdc9b2;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(52px, 8vw, 88px);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -2px;
+  margin: 25px 0;
+}
+
+.hero h1 span {
+  color: #c3cbb0;
+  font-style: italic;
+}
+
+.hero-description {
+  max-width: 590px;
+  color: #d3dace;
+  font-size: 16px;
+}
+
+.hero-bottom {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-top: 38px;
+  flex-wrap: wrap;
+}
+
+.primary-link {
+  background: var(--cream);
+  color: var(--green);
+  padding: 13px 23px;
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 3px;
+  transition: .2s;
+}
+
+.primary-link:hover {
+  background: white;
+  transform: translateY(-2px);
+}
+
+.secondary-link {
+  color: #d3dace;
+  font-size: 13px;
+}
+
+/* SECTIONS */
+
+section {
+  padding: 100px 0;
+}
+
+.section-heading {
+  margin-bottom: 45px;
+}
+
+.section-number {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: var(--olive);
+  font-weight: 700;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(34px, 5vw, 48px);
+  font-weight: 500;
+  margin-top: 10px;
+  color: var(--green);
+  line-height: 1.2;
+}
+
+.section-intro {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 12px;
+  max-width: 620px;
+}
+
+/* ABOUT */
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 70px;
+  align-items: start;
+}
+
+.about h2 {
+  font-family: 'Playfair Display', serif;
+  color: var(--green);
+  font-size: 42px;
+  line-height: 1.2;
+  font-weight: 500;
+}
+
+.about-text {
+  color: #667065;
+  font-size: 15px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 25px;
+}
+
+.skill {
+  border: 1px solid var(--line);
+  padding: 7px 13px;
+  font-size: 11px;
+  color: var(--green);
+  border-radius: 2px;
+}
+
+/* PROJECTS */
+
+.academic {
+  background: #eae5d5;
+}
+
+.project-list {
+  border-top: 1px solid var(--line);
+}
+
+.project {
+  display: grid;
+  grid-template-columns: 75px 1fr auto;
+  gap: 25px;
+  align-items: center;
+  padding: 32px 10px;
+  border-bottom: 1px solid var(--line);
+  transition: .2s;
+}
+
+.project:hover {
+  background: #f1eddf;
+}
+
+.project-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  color: #9b9e87;
+}
+
+.project-info h3 {
+  color: var(--green);
+  font-size: 21px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.project-info p {
+  color: #74796e;
+  font-size: 13px;
+  max-width: 570px;
+}
+
+.project-meta {
+  color: var(--olive);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.project-action {
+  border: 1px solid #a5ad99;
+  padding: 9px 16px;
+  color: var(--green);
+  font-size: 12px;
+  white-space: nowrap;
+  border-radius: 2px;
+  transition: .2s;
+}
+
+.project-action:hover {
+  background: var(--green);
+  color: var(--cream);
+}
+
+/* INDEPENDENT PROJECTS */
+
+.independent {
+  background: var(--cream);
+}
+
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.game-card {
+  border: 1px solid var(--line);
+  background: #f8f5eb;
+  transition: .25s;
+}
+
+.game-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--olive);
+}
+
+.game-visual {
+  height: 225px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.kpop-visual {
+  background: #e7d8d0;
+  color: #694d54;
+}
+
+.plane-visual {
+  background: #d8dfd0;
+  color: #365b48;
+}
+
+.visual-label {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 4vw, 45px);
+  font-weight: 600;
+  text-align: center;
+  padding: 20px;
+}
+
+.visual-small {
+  position: absolute;
+  bottom: 17px;
+  right: 20px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.game-content {
+  padding: 27px;
+}
+
+.game-category {
+  color: var(--olive);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.game-content h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  font-weight: 500;
+  color: var(--green);
+  margin: 9px 0;
+}
+
+.game-content p {
+  font-size: 13px;
+  color: #72776c;
+  min-height: 65px;
+}
+
+.game-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 23px;
+  padding-top: 17px;
+  border-top: 1px solid var(--line);
+}
+
+.game-platform {
+  font-size: 11px;
+  color: var(--olive);
+  font-weight: 600;
+}
+
+.game-link {
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.game-link:hover {
+  text-decoration: underline;
+}
+
+/* CONTACT */
+
+.contact {
+  background: var(--green);
+  color: var(--cream);
+}
+
+.contact .section-number {
+  color: #bdc9b2;
+}
+
+.contact h2 {
+  color: var(--cream);
+  font-family: 'Playfair Display', serif;
+  font-size: 48px;
+  font-weight: 500;
+  margin: 15px 0;
+}
+
+.contact p {
+  color: #d3dace;
+  font-size: 14px;
+  max-width: 550px;
+}
+
+.contact-button {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 13px 22px;
+  background: var(--cream);
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.contact-button:hover {
+  background: white;
+}
+
+/* FOOTER */
+
+footer {
+  background: #102d23;
+  color: #b9c5b7;
+  padding: 25px 0;
+  font-size: 11px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+  nav {
+    height: auto;
+    min-height: 75px;
+    flex-wrap: wrap;
+    padding: 15px 0;
+  }
+
+  .nav-links {
+    gap: 15px;
+    font-size: 11px;
+  }
+
+  .hero {
+    padding: 85px 0;
+  }
+
+  section {
+    padding: 70px 0;
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .project {
+    grid-template-columns: 45px 1fr;
+    gap: 15px;
+  }
+
+  .project-action {
+    grid-column: 2;
+    width: fit-content;
+  }
+
+  .game-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-content {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a href="#" class="logo">JP.</a>
+
+      <div class="nav-links">
+        <a href="#about">Sobre mí</a>
+        <a href="#academic">Académicos</a>
+        <a href="#independent">Proyectos</a>
+        <a href="#contact">Contacto</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- PRESENTACIÓN -->
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+
+        <div class="eyebrow">
+          Portfolio personal · 2026
+        </div>
+
+        <h1>
+          Juan Ignacio<br>
+          <span>Pazos.</span>
+        </h1>
+
+        <p class="hero-description">
+          Estudiante y desarrollador de videojuegos.
+          Interesado en el diseño de experiencias interactivas,
+          la programación y la creación de proyectos propios.
+        </p>
+
+        <div class="hero-bottom">
+          <a href="#academic" class="primary-link">
+            Explorar proyectos ↗
+          </a>
+
+          <a href="#about" class="secondary-link">
+            Conocer más sobre mí ↓
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MI -->
+
+  <section id="about">
+    <div class="container">
+
+      <div class="about">
+
+        <div>
+          <div class="section-number">PRESENTACIÓN</div>
+          <h2>Sobre mí y lo que hago.</h2>
+        </div>
+
+        <div>
+          <p class="about-text">
+            Soy estudiante de desarrollo de videojuegos y
+            disfruto trabajar en proyectos que combinan
+            creatividad, programación y diseño.
+
+            <br><br>
+
+            A lo largo de mi formación desarrollé diferentes
+            trabajos utilizando distintas herramientas.
+            También llevo adelante proyectos independientes
+            en Roblox, donde trabajo en el diseño de juegos,
+            sus mecánicas y la experiencia de los jugadores.
+          </p>
+
+          <div class="skills">
+            <span class="skill">Roblox Studio</span>
+            <span class="skill">Luau</span>
+            <span class="skill">Unity</span>
+            <span class="skill">Scratch</span>
+            <span class="skill">Blender</span>
+            <span class="skill">Game Design</span>
+            <span class="skill">UI Design</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS ACADEMICOS -->
+
+  <section class="academic" id="academic">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="section-number">
+          01 — FORMACIÓN
+        </div>
+
+        <h2>Proyectos académicos.</h2>
+
+        <p class="section-intro">
+          Trabajos realizados durante los distintos niveles
+          de formación en desarrollo de videojuegos.
+        </p>
+      </div>
+
+      <div class="project-list">
+
+        <article class="project">
+          <div class="project-number">01</div>
+
+          <div class="project-info">
+            <div class="project-meta">Nivel I · Scratch</div>
+            <h3>Actividad Gato</h3>
+            <p>
+              Proyecto realizado en Scratch como parte
+              de las primeras experiencias de programación
+              y desarrollo de videojuegos.
+            </p>
+          </div>
+
+          <a class="project-action"
+             href="archivos/actividad-gato.sb3"
+             download>
+            Descargar proyecto ↗
+          </a>
+        </article>
+
+        <article class="project">
+          <div class="project-number">02</div>
+
+          <div class="project-info">
+            <div class="project-meta">Nivel II · Videojuego</div>
+            <h3>Batalla del Guerrero</h3>
+            <p>
+              Videojuego desarrollado como trabajo práctico
+              del segundo nivel de formación.
+            </p>
+          </div>
+
+          <a class="project-action"
+             href="archivos/batalla-del-guerrero.exe"
+             download>
+            Descargar juego ↗
+          </a>
+        </article>
+
+        <article class="project">
+          <div class="project-number">03</div>
+
+          <div class="project-info">
+            <div class="project-meta">Nivel III · Unity 3D</div>
+            <h3>Trabajo Final</h3>
+            <p>
+              Proyecto de desarrollo tridimensional realizado
+              en Unity, correspondiente al tercer nivel.
+            </p>
+          </div>
+
+          <a class="project-action"
+             href="archivos/proyecto-nivel-3.zip"
+             download>
+            Descargar archivos ↗
+          </a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTOS INDEPENDIENTES -->
+
+  <section class="independent" id="independent">
+    <div class="container">
+
+      <div class="section-heading">
+        <div class="section-number">
+          02 — DESARROLLO INDEPENDIENTE
+        </div>
+
+        <h2>Proyectos independientes.</h2>
+
+        <p class="section-intro">
+          Videojuegos desarrollados de manera independiente
+          y publicados en la plataforma Roblox.
+        </p>
+      </div>
+
+      <div class="game-grid">
+
+        <article class="game-card">
+
+          <div class="game-visual kpop-visual">
+            <div class="visual-label">
+              My KPOP<br>Singers 2
+            </div>
+            <span class="visual-small">Collect · Play · Trade</span>
+          </div>
+
+          <div class="game-content">
+
+            <div class="game-category">
+              ROBLOX · COLLECTION GAME
+            </div>
+
+            <h3>My KPOP Singers 2</h3>
+
+            <p>
+              Juego de colección inspirado en el mundo del K-pop.
+              Los jugadores pueden conseguir cantantes, reunir
+              cartas, mejorar sus colecciones y progresar dentro
+              del juego.
+            </p>
+
+            <div class="game-footer">
+              <span class="game-platform">Roblox</span>
+
+              <a class="game-link"
+                 href="https://www.roblox.com/games/113562358692735/My-KPOP-Singers-2"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Jugar al juego ↗
+              </a>
+            </div>
+
+          </div>
+        </article>
+
+        <article class="game-card">
+
+          <div class="game-visual plane-visual">
+            <div class="visual-label">
+              Load The<br>Plane!
+            </div>
+            <span class="visual-small">Build · Upgrade · Fly</span>
+          </div>
+
+          <div class="game-content">
+
+            <div class="game-category">
+              ROBLOX · SIMULATOR
+            </div>
+
+            <h3>Load The Plane!</h3>
+
+            <p>
+              Simulador de aeropuerto en el que los jugadores
+              transportan equipaje, cargan aviones, contratan
+              trabajadores y desarrollan su propio aeropuerto.
+            </p>
+
+            <div class="game-footer">
+              <span class="game-platform">Roblox</span>
+
+              <a class="game-link"
+                 href="https://www.roblox.com/games/139534576397546/Load-the-Plane"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                Jugar al juego ↗
+              </a>
+            </div>
+
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+
+  <section class="contact" id="contact">
+    <div class="container">
+
+      <div class="section-number">
+        03 — CONTACTO
+      </div>
+
+      <h2>Sigamos en contacto.</h2>
+
+      <p>
+        Podés conocer más sobre mis proyectos y mi trabajo
+        a través de mi perfil de GitHub.
+      </p>
+
+      <a class="contact-button"
+         href="https://github.com/JuanyPazos"
+         target="_blank"
+         rel="noopener noreferrer">
+        Visitar mi GitHub ↗
+      </a>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <span>© 2026 Juan Ignacio Pazos.</span>
+      <span>Portfolio personal · Desarrollo de videojuegos</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
